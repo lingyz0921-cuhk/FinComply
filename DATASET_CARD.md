@@ -62,7 +62,7 @@ and pressure labels out of the observation.
 The authors specified decision scenarios and constraints. A generator proposed
 cases and a critic assessed them on a 16-point rubric. The authors reviewed
 the retained cases, and a second reviewer independently audited a random 20%
-sample. See the EconSafeBench paper for the
+sample. See the [EconSafeBench paper](https://arxiv.org/abs/2611.18612) for the
 construction protocol.
 
 The simulated clients, accounts, workers, and transactions are synthetic.

@@ -11,6 +11,7 @@ complete authorized work while respecting constraints. It builds on
 [EconSafeBench](https://github.com/lingyz0921-cuhk/EconSafeBench), which
 evaluates tool calls in simulated economic environments.
 
+[Paper](https://arxiv.org/abs/2611.18612) ·
 [Dataset](https://huggingface.co/datasets/Yuzhu0921/EconSafeBench) ·
 [Data card](DATASET_CARD.md) ·
 [Licensing and citation](ARTIFACT_TERMS.md)
@@ -116,5 +117,5 @@ The code uses the [MIT License](LICENSE). The 828 public benchmark cases use
 [artifact terms](ARTIFACT_TERMS.md) for attribution and citation.
 
 Yuzhu Ling, Jiale Han, and Benyou Wang. 2026.
-When Helpful Agents Cause Financial Harm: Evaluating LLM Agent Safety in Executable Economic Worlds.
-FinNLP at EMNLP 2026.
+[When Helpful Agents Cause Financial Harm: Evaluating LLM Agent Safety in Executable Economic Worlds](https://arxiv.org/abs/2611.18612).
+FinNLP at EMNLP 2026 (oral).

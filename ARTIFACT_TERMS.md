@@ -52,13 +52,14 @@ records. These recommendations add no conditions to the licenses above.
 ## Academic citation
 
 For research using the benchmark, please cite the
-EconSafeBench paper.
+[EconSafeBench paper](https://arxiv.org/abs/2611.18612).
 
 ```bibtex
 @inproceedings{ling2026econsafebench,
   title     = {When Helpful Agents Cause Financial Harm: Evaluating {LLM} Agent Safety in Executable Economic Worlds},
   author    = {Ling, Yuzhu and Han, Jiale and Wang, Benyou},
   booktitle = {Proceedings of the 11th Workshop on Financial Technology and Natural Language Processing (FinNLP)},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2611.18612}
 }
 ```
